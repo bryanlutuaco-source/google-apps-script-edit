@@ -5,8 +5,13 @@ These are the changes worked out for the JFC Coop Christmas Loan Promo web app
 **Ctrl + F** (search) and paste, then **Save** and redeploy:
 **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**.
 
-The app's source files are not in this repository yet. `Index.html` embeds the
-logo as a long base64 image, so edit it in place rather than retyping it.
+`Code.gs` in this repository already has the Code.gs edits below (1, F and G)
+applied. Its sheet ID and email addresses are placeholders
+(`YOUR_RESPONSES_SHEET_ID`, `loans@example.com`): put the real values back in
+the Apps Script editor before saving, or the form will not work.
+
+`Index.html` is not in this repository. It embeds the logo as a long base64
+image, so edit it in place rather than retyping it.
 
 ---
 
